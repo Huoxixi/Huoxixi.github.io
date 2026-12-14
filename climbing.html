@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>攀岩定线辅助系统 · 戴翔宇</title>
+  <meta name="description" content="几条路线共用一面墙。攀岩者拍下岩壁，在照片上选出要用的岩点，复练时按图找回这条线。">
+  <meta name="theme-color" content="#fbf9f4">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="portfolio.js" defer></script>
+  <script src="video.js" defer></script>
+</head>
+<body id="top" class="climbing">
+<a class="skip" href="#main">跳到正文</a>
+<header>
+  <a class="brand" href="index.html" aria-label="戴翔宇，作品集首页"><span class="mark" aria-hidden="true"></span>戴翔宇</a>
+  <a class="back" href="index.html"><svg aria-hidden="true" class="icon right" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M1 10h18M10 1l9 9-9 9"/></svg>全部项目</a>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="project">
+    <div class="show-head">
+      <h1 id="project">攀岩定线辅助系统</h1>
+      <nav class="materials" aria-label="攀岩定线辅助系统资料">
+        <button data-photo="library" type="button" aria-haspopup="dialog"><svg aria-hidden="true" class="icon photo" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M2 3H18V17H2Z M2 14L7 9L11 13L14 11L18 15"/><circle cx="13" cy="7" r="1"/></svg>岩点细节<svg aria-hidden="true" class="icon arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M3 17 17 3M4 3h13v13"/></svg></button>
+      </nav>
+    </div>
+    <figure class="showcase" aria-label="成果样例">
+      <button type="button" class="sample whole" data-photo="route" id="sample-0" aria-label="放大查看路线编辑" aria-haspopup="dialog">
+        <img src="assets/samples/climb-route.png" alt="黄色线路的岩点标记和右侧编辑面板" fetchpriority="high">
+        <span class="enlarge-hint" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6M2 12v6h6m4 0h6v-6"/></svg></span>
+      </button>
+      <button type="button" class="sample whole" data-photo="routeBook" id="sample-1" hidden aria-label="放大查看路线库" aria-haspopup="dialog">
+        <img src="assets/samples/climb-library.png" alt="路线库中的黄色线路卡片" >
+        <span class="enlarge-hint" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6M2 12v6h6m4 0h6v-6"/></svg></span>
+      </button>
+      <figcaption><div class="views" role="group" aria-label="切换样例"><button type="button" aria-pressed="true" aria-controls="sample-0" data-note="黄色线路 · 岩点标记">路线编辑</button><button type="button" aria-pressed="false" aria-controls="sample-1" data-note="已保存的线路 · 13 个岩点">路线库</button></div><span aria-live="polite">黄色线路 · 岩点标记</span></figcaption>
+    </figure>
+  </section>
+  <section class="overview" aria-labelledby="about">
+    <h2 id="about">项目简介</h2>
+    <dl>
+      <div><dt>目标用户</dt><dd>在岩馆自主练习的攀岩者。</dd></div>
+      <div><dt>使用需求</dt><dd>多条线路共用一面岩壁。下次复练时，要找回上次用过的岩点，还要看清自己卡在哪一步。</dd></div>
+      <div><dt>技术栈</dt><dd>Vue 3、Python、FastAPI、OpenCV、RTMW-L</dd></div>
+      <div><dt>已实现功能</dt><dd>从照片取色，识别同色岩点，确认后保存到路线库。回放时，真人动作和身体移动轨迹并排显示。</dd></div>
+    </dl>
+  </section>
+  <section class="case" aria-labelledby="work-title">
+    <div class="lead">
+      <h2 id="work-title">流程优化</h2>
+      <div>
+        <h3>先选颜色，再确认岩点</h3>
+        <p>原来上传照片就开始识别，整面墙的候选点混在一起。改版后，攀岩者先在原图上取色，系统只选中目标颜色的岩点。</p>
+        <p>漏选时可以点回其他候选点。整块都没识别出来，就沿边缘手动画出轮廓。即使一个点也没找到，仍能继续补点、保存。</p>
+      </div>
+    </div>
+    <div class="evidence routes">
+      <figure>
+        <button type="button" class="library" data-photo="library" aria-label="查看已保存的 13 个岩点">
+          <span class="crop"><img src="assets/samples/climb-library.png" alt="已保存的黄色线路"></span>
+        </button>
+        <figcaption>已保存的黄色线路 &nbsp;·&nbsp; 13 个岩点</figcaption>
+      </figure>
+      <figure>
+        <button type="button" class="comparison" data-photo="route" aria-label="放大查看路线编辑">
+          <img src="assets/samples/climb-route.png" alt="定线编辑中手动修正黄色岩点">
+        </button>
+        <figcaption>路线编辑 &nbsp;·&nbsp; 手动修正岩点</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer><a class="next" href="customer-service.html"><span>下一项</span><strong>电商客服平台<svg aria-hidden="true" class="icon right" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M1 10h18M10 1l9 9-9 9"/></svg></strong></a></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="bar">
+    <h2 id="viewer-title"></h2>
+    <button class="close" type="button" aria-label="关闭" autofocus><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 3 17 17M3 17 17 3"/></svg></button>
+  </div>
+  <div class="content"></div>
+</dialog>
+</body>
+</html>

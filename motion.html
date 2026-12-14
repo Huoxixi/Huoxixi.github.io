@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>轻量级 3D 动捕 · 戴翔宇</title>
+  <meta name="description" content="逐帧摆出一段舞很费时。创作者可以直接用录像驱动角色，再单独调整手势和落脚。">
+  <meta name="theme-color" content="#191723">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="portfolio.js" defer></script>
+  <script src="video.js" defer></script>
+</head>
+<body id="top" class="motion">
+<a class="skip" href="#main">跳到正文</a>
+<header>
+  <a class="brand" href="index.html" aria-label="戴翔宇，作品集首页"><span class="mark" aria-hidden="true"></span>戴翔宇</a>
+  <a class="back" href="index.html"><svg aria-hidden="true" class="icon right" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M1 10h18M10 1l9 9-9 9"/></svg>全部项目</a>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="project">
+    <div class="show-head">
+      <h1 id="project">轻量级 3D 动捕</h1>
+      <nav class="materials" aria-label="轻量级 3D 动捕资料">
+        <button data-read="motion-table" type="button" aria-haspopup="dialog"><svg aria-hidden="true" class="icon sheet" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M3 1H12L17 6V19H3Z M12 1V6H17 M6 10H14 M6 14H14 M10 8V16"/></svg>逐帧测量表<svg aria-hidden="true" class="icon arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M3 17 17 3M4 3h13v13"/></svg></button>
+      </nav>
+    </div>
+    <div class="evidence measurements">
+      <div class="summary">
+        <h3 class="metric">55 → 7 px</h3>
+        <strong>膝线横向跳动峰值</strong>
+        <p class="muted">在这段换脚动作中，按每秒 30 次取样，共 25 个时间点。另一处转身仍有回摆和局部脚滑。</p>
+      </div>
+      <figure class="chart" aria-label="11.85 至 12.65 秒的膝线横向位移对照">
+        <figcaption><span class="s3">修前</span><span class="s4">修后</span><small>跳动 / 像素</small></figcaption>
+        <div class="plot">
+          <div class="gridline" style="top:0%"><span>60</span></div>
+          <div class="gridline" style="top:33.33333333333333%"><span>40</span></div>
+          <div class="gridline" style="top:66.66666666666666%"><span>20</span></div>
+          <div class="gridline" style="top:100%"><span>0</span></div>
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" class="series s3"><polyline fill="none" stroke="currentColor" vector-effect="non-scaling-stroke" points="4.167,92.500 8.333,96.667 12.500,89.167 16.667,60.000 20.833,30.833 25.000,22.500 29.167,8.333 33.333,23.333 37.500,67.500 41.667,95.833 45.833,95.833 50.000,96.667 54.167,53.333 58.333,10.833 62.500,52.500 66.667,94.167 70.833,96.667 75.000,95.000 79.167,95.000 83.333,95.000 87.500,73.333 91.667,51.667 95.833,84.167"/></svg>
+            <i class="peak s3" style="left:29.166666666666668%;top:8.333333333333343%"></i>
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" class="series s4"><polyline fill="none" stroke="currentColor" vector-effect="non-scaling-stroke" points="4.167,95.000 8.333,95.000 12.500,95.833 16.667,95.000 20.833,91.667 25.000,96.667 29.167,96.667 33.333,95.000 37.500,100.000 41.667,96.667 45.833,95.000 50.000,98.333 54.167,96.667 58.333,98.333 62.500,98.333 66.667,96.667 70.833,98.333 75.000,91.667 79.167,95.833 83.333,94.167 87.500,92.500 91.667,98.333 95.833,88.333"/></svg>
+            <i class="peak s4" style="left:95.83333333333334%;top:88.33333333333333%"></i>
+          <span class="axis"><span>11.85 s</span><span>12.25 s</span><span>12.65 s</span></span>
+          <div class="crosshair" hidden></div>
+          <output hidden></output>
+          <input type="range" min="0" max="24" value="7" step="1" aria-label="按左右键查看各采样点的位移">
+        </div>
+      </figure>
+    </div>
+  </section>
+  <section class="overview" aria-labelledby="about">
+    <h2 id="about">项目简介</h2>
+    <dl>
+      <div><dt>目标用户</dt><dd>制作 3D 舞蹈短片的创作者。</dd></div>
+      <div><dt>使用需求</dt><dd>逐帧摆姿势费时。创作者希望沿用原舞节奏，只微调手势和落脚。</dd></div>
+      <div><dt>技术栈</dt><dd>Python、RTMW-L、InstantHMR、Blender</dd></div>
+      <div><dt>已实现功能</dt><dd>从单人录像提取动作，驱动 3D 角色。可导出带原声的 MP4，也能在 Blender 工程里继续调整关键帧。</dd></div>
+    </dl>
+  </section>
+  <section class="case" aria-labelledby="work-title">
+    <div class="lead">
+      <h2 id="work-title">我的工作</h2>
+      <div>
+        <h3>找出换脚时的全身抖动，制定验收标准</h3>
+        <p>我看成片时发现，换脚瞬间膝盖和上身一起抖动。复查发现，脚尖和脚跟短暂丢失，系统校正鞋底高度时带动了全身。</p>
+        <p>修订版分别衔接两只脚短暂丢失的轨迹。我要求对齐修前修后的 11.85–12.65 秒，既看膝线跳动，也看重心转移是否自然。逐帧测量由 AI 辅助。</p>
+      </div>
+    </div>
+
+    <p class="credits">测量所用成片 22.83 秒 &nbsp;·&nbsp; 1080 × 1920 &nbsp;·&nbsp; 60 FPS<br>角色模型 / 很ying的哈呵</p>
+  </section>
+</main>
+<footer><a class="next" href="climbing.html"><span>下一项</span><strong>攀岩定线辅助系统<svg aria-hidden="true" class="icon right" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M1 10h18M10 1l9 9-9 9"/></svg></strong></a></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="bar">
+    <h2 id="viewer-title"></h2>
+    <button class="close" type="button" aria-label="关闭" autofocus><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 3 17 17M3 17 17 3"/></svg></button>
+  </div>
+  <div class="content"></div>
+</dialog>
+</body>
+</html>

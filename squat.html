@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>动作复盘 · 戴翔宇</title>
+  <meta name="description" content="独自练深蹲时，很难看清自己蹲了多深。点选一次动作，录像停在最低点，旁边列出膝关节角度和补拍建议。">
+  <meta name="theme-color" content="#f8faff">
+  <link rel="stylesheet" href="portfolio.css">
+  <script src="portfolio.js" defer></script>
+  <script src="video.js" defer></script>
+</head>
+<body id="top" class="squat">
+<a class="skip" href="#main">跳到正文</a>
+<header>
+  <a class="brand" href="index.html" aria-label="戴翔宇，作品集首页"><span class="mark" aria-hidden="true"></span>戴翔宇</a>
+  <a class="back" href="index.html"><svg aria-hidden="true" class="icon right" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M1 10h18M10 1l9 9-9 9"/></svg>全部项目</a>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="project">
+    <div class="show-head">
+      <h1 id="project">动作复盘</h1>
+      <nav class="materials" aria-label="动作复盘资料">
+        <a href="https://www.figma.com/proto/a7FPz5cJbheXVSEb3YEwvJ/?node-id=3-2&amp;starting-point-node-id=3%3A2" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon fig" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M10 1H7A3 3 0 0 0 7 7H13A3 3 0 0 0 13 1H10V16A3 3 0 1 1 7 13H10 M7 7A3 3 0 1 0 7 13"/><circle cx="13" cy="10" r="3"/></svg>交互原型<svg aria-hidden="true" class="icon arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M3 17 17 3M4 3h13v13"/></svg></a>
+        <button data-read="squat-prd" type="button" aria-haspopup="dialog"><svg aria-hidden="true" class="icon doc" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M3 1H12L17 6V19H3Z M12 1V6H17 M6 10H14 M6 14H14"/></svg>PRD<svg aria-hidden="true" class="icon arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M3 17 17 3M4 3h13v13"/></svg></button>
+        <button data-watch="training" type="button" aria-haspopup="dialog"><svg aria-hidden="true" class="icon play" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><circle cx="10" cy="10" r="8.4"/><path fill="currentColor" stroke="none" d="M8 5.9 14 10 8 14.1Z"/></svg>训练原片<svg aria-hidden="true" class="icon arrow" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M3 17 17 3M4 3h13v13"/></svg></button>
+      </nav>
+    </div>
+    <figure class="showcase" aria-label="成果样例">
+      <button type="button" class="sample whole" data-photo="workbench" id="sample-0" aria-label="放大查看训练工作台" aria-haspopup="dialog">
+        <img src="assets/samples/squat-workbench.png" alt="训练首页，可导入视频或打开示例复盘" fetchpriority="high">
+        <span class="enlarge-hint" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6M2 12v6h6m4 0h6v-6"/></svg></span>
+      </button>
+      <button type="button" class="sample paired" data-photo="low" id="sample-1" hidden aria-label="放大查看低位详情" aria-haspopup="dialog">
+        <img src="assets/squat-low.jpg" alt="训练原片 3.47 秒"><img src="assets/squat-prototype.png" alt="同一时刻的低位详情原型">
+        <span class="enlarge-hint" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.65"><path d="M2 8V2h6m4 0h6v6M2 12v6h6m4 0h6v-6"/></svg></span>
+      </button>
+      <figcaption><div class="views" role="group" aria-label="切换样例"><button type="button" aria-pressed="true" aria-controls="sample-0" data-note="训练首页">训练工作台</button><button type="button" aria-pressed="false" aria-controls="sample-1" data-note="第二次深蹲 · 3.47 秒">低位详情</button></div><span aria-live="polite">训练首页</span></figcaption>
+    </figure>
+  </section>
+  <section class="overview" aria-labelledby="about">
+    <h2 id="about">项目简介</h2>
+    <dl>
+      <div><dt>目标用户</dt><dd>用手机录像自查动作的练习者。</dd></div>
+      <div><dt>使用需求</dt><dd>一组深蹲做完，很难快速找到每次的最低点，判断自己蹲得有多深。</dd></div>
+      <div><dt>技术栈</dt><dd>Python、OpenCV、ONNX Runtime、SQLite、JavaScript</dd></div>
+      <div><dt>已实现功能</dt><dd>录像按次分段，点选下蹲、最低点或站直就能回到原片。视频助教结合本次读数解答问题，画面不清时提示补拍。</dd></div>
+    </dl>
+  </section>
+  <section class="case" aria-labelledby="work-title">
+    <div class="lead">
+      <h2 id="work-title">我的工作</h2>
+      <div>
+        <h3>制定反馈规则，核对每次动作的回放和建议</h3>
+        <p>内部走查时，问“这次蹲到平行了吗？”，助教只给了拍摄指南。我把反馈顺序定为先说本次动作表现，再解释缺少什么依据、下一组怎么拍。</p>
+        <p>我审阅走查结果时，重点看切换动作后，建议和回放能否指向同一帧。第一蹲的最低点在 1.27 秒，第二蹲在 3.47 秒。</p>
+      </div>
+    </div>
+    <div class="evidence action-stages">
+      <div class="strip" role="group" aria-label="查看这次动作的三个阶段">
+        <button type="button" data-watch="training" data-pos="2.53" data-phase="0" aria-pressed="false" aria-haspopup="dialog">
+          <img src="assets/squat-down.jpg" alt="">
+          <span>下蹲<small>2.53 s</small></span>
+        </button>
+        <button type="button" data-watch="training" data-pos="3.47" data-phase="1" aria-pressed="true" aria-haspopup="dialog">
+          <img src="assets/squat-low.jpg" alt="">
+          <span>最低点<small>3.47 s</small></span>
+        </button>
+        <button type="button" data-watch="training" data-pos="4.47" data-phase="2" aria-pressed="false" aria-haspopup="dialog">
+          <img src="assets/squat-up.jpg" alt="">
+          <span>站直<small>4.47 s</small></span>
+        </button>
+      </div>
+      <div class="low-note">
+        <h3 class="metric">3.47 秒</h3>
+        <p>大腿与画面水平线相差 5.9°。脚边的地面方向看不清，能否蹲到平行还得补拍确认。</p>
+        <p class="muted">下一组从侧面拍，把髋、膝和脚边地面一起拍进来。</p>
+      </div>
+    </div>
+    <p class="credits source-credit"><span>侧拍样例 · </span><span>S Ashlesh Pai、Pratham PN、Advith P、Abhishek Mashetty · </span><a href="https://doi.org/10.17632/kgbb3yn47p.1" target="_blank" rel="noopener">Multi-View Fitness Dataset v1</a><span> &nbsp;<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> · 原片保留，静帧经截取、缩放及界面标注。</span></p>
+  </section>
+</main>
+<footer><a class="next" href="motion.html"><span>下一项</span><strong>轻量级 3D 动捕<svg aria-hidden="true" class="icon right" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.55"><path d="M1 10h18M10 1l9 9-9 9"/></svg></strong></a></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+  <div class="bar">
+    <h2 id="viewer-title"></h2>
+    <button class="close" type="button" aria-label="关闭" autofocus><svg width="20" height="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 3 17 17M3 17 17 3"/></svg></button>
+  </div>
+  <div class="content"></div>
+</dialog>
+</body>
+</html>
