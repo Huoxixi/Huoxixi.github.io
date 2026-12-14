@@ -159,7 +159,13 @@ document.querySelectorAll('[data-read]').forEach(button=>{
 });
 
 // Original images and crops. All regions are in source pixels.
+const sequence=['reviewFlow','detailFlow','guideFlow','selectFlow','compareFlow'];
 const photos = {
+  reviewFlow:['原型 · 整组复盘','整组','flow-42.png',sequence],
+  detailFlow:['原型 · 动作细节','低位','squat-prototype.png',sequence],
+  guideFlow:['原型 · 训练解读','解读','flow-103.png',sequence],
+  selectFlow:['原型 · 选择两次动作','选择','flow-190.png',sequence],
+  compareFlow:['原型 · 两次动作对照','对照','flow-208.png',sequence],
   workbench:['动作复盘 · 训练首页','训练首页','samples/squat-workbench.png',['workbench','low','prototype']],
   routeBook:['路线库 · 已保存的黄色线路','完整路线库','samples/climb-library.png',['routeBook','library']],
   customer:['另一条咨询 · 配件型号','顾客端','samples/service-customer.jpg',['customer','desk']],
@@ -181,6 +187,19 @@ function photoPanel(button) {
   const stage=document.createElement('div');
   stage.className='photo-stage';
   content.append(tabs,stage);
+  if (sequence.includes(id)) {
+    tabs.style.gap='clamp(2px,1vw,16px)';
+    tabs.setAttribute('aria-label','复盘原型页面');
+    tabs.setAttribute('role','group');
+    tabs.addEventListener('keydown',e=>{
+      if(!['ArrowLeft','ArrowRight'].includes(e.key))return;
+      e.preventDefault();
+      const step=e.key==='ArrowRight'?1:-1;
+      const ix=(sequence.indexOf(id)+step+sequence.length)%sequence.length;
+      tabs.children[ix].click();
+      tabs.children[ix].focus();
+    });
+  }
   for(const key of photos[id][3]) {
     const tab=document.createElement('button');
     tab.textContent=photos[key][1];
