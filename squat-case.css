@@ -1,0 +1,113 @@
+/* Motion analysis only. The other four gallery pieces use their own original styles. */
+#squat .review-pair {gap:3%; padding:0 3.7%}
+#squat .review-pair img:first-child {width:71.3%}
+#squat .review-pair img:last-child {width:25.25%}
+.squat .review-name {font-size:.64em;color:var(--dim);letter-spacing:0;font-weight:520;white-space:nowrap}
+.squat .review-stage {gap:clamp(12px,2.3vw,42px);cursor:auto}
+.squat .review-stage button {height:100%;position:relative;cursor:zoom-in;display:flex;justify-content:center;align-items:center;max-width:70%;min-width:0}
+.squat .review-stage button+button {max-width:25%}
+.squat .review-stage img {object-fit:contain;max-width:100%;max-height:100%;height:auto;width:auto}
+.squat .review-stage button:hover img {box-shadow:0 8px 23px #17365c33}
+.squat .review-links,.squat .review-links a,.squat .review-inline {display:flex;align-items:center;flex-wrap:wrap;gap:0 24px}
+.squat .review-links a,.squat .review-inline {font-size:16px;min-height:44px;gap:5px;color:var(--accent);font-weight:560}
+.squat .review-inline {display:inline-flex}
+.squat .review-links svg,.squat .review-inline svg {width:13px;height:13px}
+.squat .review-inline:hover,.squat .review-links a:hover,.squat .source-credit a {text-decoration:underline;text-underline-offset:4px}
+.squat .review-links {margin-top:-7px;margin-bottom:-7px}
+.squat .review-stages {margin-top:25px}
+.squat .review-stages .strip button {cursor:pointer}
+.squat .review-stages .strip img {aspect-ratio:9/16;object-fit:contain}
+.squat .review-stages .strip button:hover img {outline:2px solid var(--accent);outline-offset:2px}
+.squat .case-text {font-size:clamp(17px,1.31vw,20px);line-height:1.75}
+.squat .case-text strong,.squat .lead strong {font-weight:620}
+.squat .demo-note {font-size:15px;color:var(--dim);line-height:1.65}
+.squat .ask {align-self:center}
+.squat .ask h3 {font-size:clamp(20px,1.62vw,26px);line-height:1.45;font-weight:620;margin:18px 0 12px}
+.squat .ask .reading {font-size:clamp(32px,3.25vw,50px);font-weight:630;letter-spacing:-.03em;color:var(--accent);line-height:1.25;display:block;margin-bottom:12px;font-variant-numeric:tabular-nums}
+.squat .ask .basis {border-top:1px solid var(--line);padding-top:14px;margin-top:20px}
+.squat .modes {display:flex;align-items:center;gap:clamp(16px,1.8vw,34px);color:var(--dim);font-size:16px;line-height:1.3}
+.squat .modes button {min-height:44px;position:relative;white-space:nowrap;text-align:center}
+.squat .modes button:is([aria-pressed=true],:hover) {color:var(--accent)}
+.squat .modes button[aria-pressed=true] {font-weight:620}
+.squat .modes button[aria-pressed=true]::after {content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:currentColor}
+.squat .ask .modes {border-bottom:1px solid var(--line);margin-top:8px}
+.squat .twin-work {display:grid;grid-template-columns:minmax(0,1.9fr) minmax(255px,1fr);align-items:center;gap:clamp(24px,4.6vw,76px)}
+.squat .twin-work figure {min-width:0}
+.squat .twin-image {width:100%;display:block;position:relative;cursor:zoom-in}
+.squat .twin-image img {width:100%;height:auto;aspect-ratio:1202/829;border-radius:var(--radius);background:var(--mat)}
+.squat .twin-label {display:grid;grid-template-columns:1fr 1fr;width:100%;position:absolute;top:6%;left:0;text-align:center}
+.squat .twin-label b {justify-self:center;padding:5px 12px;font-size:clamp(13px,1.05vw,17px);font-weight:580;background:#f9fbff;color:var(--ink);border-radius:7px}
+.squat .twin-label b+b {color:#074fc1;background:#e3edff}
+.squat .twin-work figcaption {display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:10px;font-size:15px}
+.squat .twin-work .controls h4 {margin:0;font-size:16px;color:var(--dim);font-weight:470;line-height:1.45}
+.squat .twin-work .modes {font-size:clamp(16px,1.32vw,21px);color:var(--ink);gap:clamp(20px,2.1vw,36px)}
+.squat .twin-work .controls>div+div {border-top:1px solid var(--line);padding-top:18px;margin-top:18px}
+.squat .twin-work .demo-note {margin-top:9px}
+.squat .twin-work .modes button[aria-pressed=true] {color:var(--accent)}
+.squat .twin-work .controls .case-text {font-weight:580;line-height:1.6}
+.squat .takeaway {display:grid;grid-template-columns:26.5% minmax(0,1fr);gap:0;border-top:1px solid var(--line);padding:30px 0 0;margin-top:36px}
+.squat .takeaway h3 {font-size:clamp(19px,1.5vw,23px);font-weight:600;line-height:1.65}
+.squat .takeaway>div {max-width:860px}
+.squat .source-credit {max-width:1080px;text-wrap:pretty;line-height:1.7}
+.squat .source-credit p+p {margin-top:5px}
+.squat .case:last-child {padding-bottom:34px}
+.squat .review-error {color:#a1381a}
+@media(max-width:1000px) {
+ .squat .takeaway {grid-template-columns:23% 1fr}
+ .squat .twin-work {grid-template-columns:1.55fr 1fr;gap:22px}
+ .squat .twin-work .controls>div+div {margin-top:10px;padding-top:10px}
+ .squat .twin-work figcaption {font-size:13px}
+ .squat .show-head .materials {column-gap:12px}
+ .squat .review-name {font-size:.58em}
+}
+@media(max-width:739px) {
+ .squat .showcase .review-stage {gap:3%;aspect-ratio:1.47;padding:3%}
+ .squat .review-stage button {width:70%;max-width:70%}
+ .squat .review-stage button+button {width:25%;max-width:25%}
+ .squat .showcase .sample {aspect-ratio:1.47}
+ .squat .showcase figcaption:has(.views) {align-items:stretch;display:block;min-height:0}
+ .squat .showcase .views {width:100%;justify-content:space-between;gap:0;font-size:14px;border-bottom:1px solid var(--line)}
+ .squat .showcase figcaption .review-caption {display:block;text-align:left!important;font-size:13px;margin-top:10px;line-height:1.5}
+ .squat .show-head .materials {margin:2px 0 0;justify-content:flex-start;column-gap:17px}
+ .squat .review-links {flex-direction:column;align-items:flex-start}
+ .squat .review-links a,.squat .review-inline {font-size:15px}
+ .squat .ask {margin-top:20px}
+ .squat .case-text {font-size:16px;line-height:1.7}
+ .squat .demo-note {font-size:14px}
+ .squat .modes {gap:22px}
+ .squat .ask .modes {margin-top:2px}
+ .squat .ask .basis {margin-top:12px;padding-top:12px}
+ .squat .ask h3 {font-size:19px;margin:16px 0 6px}
+ .squat .ask .reading {font-size:32px;margin-bottom:9px}
+ .squat .twin-work,.squat .takeaway {display:block}
+ .squat .twin-work .controls {margin-top:12px}
+ .squat .twin-work .controls>div:not(.angle-copy) {display:flex;align-items:center;justify-content:space-between;gap:8px}
+ .squat .twin-work .controls>div+div {padding-top:3px;margin-top:3px}
+ .squat .twin-work .controls .angle-copy {padding-top:14px}
+ .squat .twin-work .controls h4 {font-size:14px}
+ .squat .twin-work .modes {font-size:15px;gap:19px}
+ .squat .twin-label b {font-size:12px;padding:3px 7px;border-radius:5px}
+ .squat .twin-work figcaption {flex-wrap:wrap;gap:2px 10px}
+ .squat .takeaway {margin-top:24px;padding-top:20px}
+ .squat .takeaway h3 {margin-bottom:6px}
+ .squat .source-credit {font-size:13px;margin-top:15px}
+ .squat .source-credit p+p {margin-top:8px}
+}
+@media(max-width:361px) {
+ .squat .review-name {font-size:16px}
+ .squat .show-head .materials {column-gap:9px}
+ .squat .review-links a {font-size:14px}
+ .squat .twin-work .modes {gap:16px}
+}
+
+.squat .review-stage[hidden] {display:none}
+.squat .review-stage button:focus-visible {outline-offset:2px}
+.squat .review-stage button img {max-height:100%;object-fit:contain}
+.squat .review-stage button {flex:0 1 auto}
+.squat .review-stage button:first-child {aspect-ratio:1260/966}
+.squat .review-stage button:last-child {aspect-ratio:390/844}
+.squat .twin-work button[aria-busy=true] {cursor:progress}
+.squat .showcase .review-stage button {overflow:visible}
+@media(max-width:739px) {.squat .review-stage button:first-child {max-height:96%}}
+
+.squat .case .lead h3 {text-wrap:balance}

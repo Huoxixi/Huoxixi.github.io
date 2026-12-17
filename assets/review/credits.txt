@@ -1,0 +1,24 @@
+动作复盘 · 数字分身配图
+
+画面来自戴翔宇制作的本地教学原型。第 2 次深蹲，原片约 3.47 秒。左侧由单机位视频估计三维关节，右侧是按教练示范整理的教学参考。展示图片记录同一时刻的 0°、35°、90° 视角，分为外形、肌肉、骨骼。未包含教练视频、模型权重或个人训练记录。
+
+示例录像和衍生姿态
+S Ashlesh Pai、Pratham PN、Advith P、Abhishek Mashetty
+A Multi-View Raw Video Dataset of Seven Fitness Exercises with Good/Bad Form Labels, v1
+https://doi.org/10.17632/kgbb3yn47p.1
+CC BY 4.0  https://creativecommons.org/licenses/by/4.0/
+侧拍样例保留原片。提取静帧、标注读数，按同一时间线驱动三维模型。
+
+三维人体与配图
+Charleeh, Écorché
+https://github.com/Charleeh/ecorche/tree/320805e06aee51e2e6f6b22533eb2a59d43f2d4d/model
+调整肩宽、腰围和站距，重建外层、头部与训练短裤，分层简化网格，重新分配骨架权重、结构分区和材质，并以本例动作驱动。三维改编与相关画面按 CC BY-SA 4.0 提供。
+https://creativecommons.org/licenses/by-sa/4.0/
+上游数据与改动说明
+https://github.com/Charleeh/ecorche/blob/320805e06aee51e2e6f6b22533eb2a59d43f2d4d/ATTRIBUTION.md
+BodyParts3D © The Database Center for Life Science, CC BY 4.0
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/
+Z-Anatomy by Gauthier Kervyn, CC BY-SA 4.0
+https://www.z-anatomy.com/
+BodyExplorer export by Johan Bellander
+https://github.com/JohanBellander/BodyExplorer/tree/7d04bf3c4de2bd9cb234dd51d7e6857c099afafd
