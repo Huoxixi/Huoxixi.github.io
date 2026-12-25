@@ -86,6 +86,14 @@ footer a,.muted,.credits,figcaption {color:var(--dim)}
 .tile:last-child:nth-child(odd) a:focus-visible .art {outline:2px solid currentColor;outline-offset:5px}
 .index footer {height:90px}
 .index footer strong {font-weight:570;font-size:17px}
+.signature {display:flex;align-items:baseline;gap:20px}
+.signature span {font-size:14px;color:var(--dim)}
+.index footer a {flex-shrink:0}
+@media(max-width:739px){
+  .index footer:has(.signature) {height:auto;min-height:84px;gap:12px;padding:14px 0}
+  .signature {flex-direction:column;gap:3px}
+  .signature span {font-size:13px;line-height:1.55}
+}
 
 /* The artwork always uses the original media proportions. */
 .art {
