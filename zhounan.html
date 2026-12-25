@@ -6,8 +6,8 @@
   <title>重建周南 · 戴翔宇</title>
   <meta name="description" content="用 Three.js 重建雪后的长沙市周南中学。在浏览器中漫游校园，或用 59 秒走进教学楼，看看一楼连廊与花园的高差是怎样修正的。">
   <meta name="theme-color" content="#f6f8fa">
-  <link rel="stylesheet" href="portfolio.css">
-  <link rel="stylesheet" href="zhounan.css">
+  <link rel="stylesheet" href="portfolio.css?v=work2">
+  <link rel="stylesheet" href="zhounan.css?v=work2">
   <script defer src="zhounan.js"></script>
 </head>
 <body id="top" class="campus">
@@ -38,18 +38,35 @@
   <section class="overview" aria-labelledby="about">
     <h2 id="about">项目简介</h2>
     <dl>
-      <div><dt>使用场景</dt><dd>想重走上学路的校友，常能找到校门和教室的照片，却很难从照片里看出，沿着哪条走廊、在哪个路口转弯，才能走回熟悉的教室。</dd></div>
+      <div><dt>使用场景</dt><dd>想重走上学路的校友，可以在雪后的校园里从校门出发，穿过广场，沿楼梯和走廊回到教室。</dd></div>
       <div><dt>漫游体验</dt><dd>打开网页就能自由行走，也可以在「设置」里开启自动漫步，从南门走到四楼。想直接回到某个地方，可以从 54 个地点中选择。</dd></div>
-      <div><dt>技术实现</dt><dd>用 Three.js 和 WebGL 2 绘制长沙市周南中学的冬日校园，把建筑、光影和脚步声打包成一个约 22 MB 的网页，保存后可以离线打开。</dd></div>
+      <div><dt>技术实现</dt><dd>Three.js、WebGL 2。长沙市周南中学冬景漫游约 22 MB，保存后可以离线打开。</dd></div>
     </dl>
   </section>
-  <section class="case" id="change" aria-labelledby="work-title">
+  <section class="case" aria-labelledby="work-title">
     <div class="lead">
-      <h2 id="work-title">我的工作</h2>
+      <h2 id="work-title">我的主要工作</h2>
+      <div>
+        <h3>从四楼外廊开始，重建上学路</h3>
+        <p>我最先搭出四楼外廊和教室。为了让校友能从南门一路走回来，我对照航拍和校园方位图，确定广场、唯诚楼和唯勇楼的相对位置，再结合返校视频、雪景照片和自己的草图，逐层核对连廊、楼梯和教室的连接方式。</p>
+        <h3>让人能走进教室，近看窗外的雪</h3>
+        <p>我用 AI 编程工具编写 Three.js 建模脚本，按楼层和开间生成门窗、栏板和课桌椅。教室里，讲台比地面高一级，讲桌前后都留出过道。走到窗边，能从同一扇窗看到庭院、对楼和飘落的雪。</p>
+        <p>我把室内光照预先算好，给布局相同的教室复用。室外根据屋顶和走廊的遮挡控制落雪，脚步声跟着步伐响起。</p>
+        <h3>让校友选一条自己的回校路线</h3>
+        <p>我把自动漫步和自由行走做在同一个场景里。想重走上学路，可以从南门自动走到四楼，途中随时停下。想直接看某间教室或一段走廊，可以先看地图，再从 54 个地点中选择，再用键鼠或触屏自由行走。我把场景和声音打包成单个网页，另做了一段 59 秒的漫步短片。</p>
+      </div>
+    </div>
+    <div class="campus-views">
+      <figure><img src="assets/zhounan/wings.webp" width="960" height="540" loading="lazy" alt="俯视两栋教学楼、连接两侧的走廊与中庭"><figcaption>两栋教学楼围合出中庭</figcaption></figure>
+      <figure><img src="assets/zhounan/hall.webp" width="960" height="540" loading="lazy" alt="四楼外廊的栏板、窗户和储物柜"><figcaption>从四楼外廊望向教室</figcaption></figure>
+      <figure><img src="assets/zhounan/desk.webp" width="960" height="540" loading="lazy" alt="教室内的讲台、首排课桌及过道"><figcaption>讲台和首排课桌之间留出过道</figcaption></figure>
+    </div>
+    <div class="lead" id="change">
+      <h2>入口修订</h2>
       <div>
         <h3>把台阶从走廊里移到花园边</h3>
-        <p>航拍能看清两栋教学楼和连廊的位置，近景里的立柱却挡住了入口。初版在走廊尽头多建了一段高台，沿廊走要先上再下，走进花园反而没有台阶。</p>
-        <p>我画出平台、楼梯和花园的相对位置，按记忆里的路线逐段核对。沿一楼走应该始终是平路，转进花园才下台阶。我据此调整了模型，也把这两条走法列入通行测试。</p>
+        <p>航拍能看清楼栋位置，近景里的立柱却挡住了入口。早期模型在走廊尽头多出一段高台，沿廊走要先上再下，进花园反而没有台阶。</p>
+        <p>我画出平台、楼梯和花园的相对位置，按记忆里的路线逐段核对。沿一楼走应该始终是平路，转进花园才下台阶。我调整了地面和碰撞范围，再从花园和走廊各选一个固定视角，对照修改前后的画面。</p>
       </div>
     </div>
     <div class="views" role="group" aria-label="选择对照视角">
@@ -63,7 +80,7 @@
     <div class="lead result">
       <h2>通行复测</h2>
       <div>
-        <p>在 Chrome 和 Edge 里，模型都通过了 <strong>130 条步行路线</strong>的自动测试。沿一楼绕行 <strong>188.4 米</strong>，脚下高度始终一致。从连廊到花园的 <strong>20 处连接点</strong>，也都能下阶后原路走回。</p>
+        <p>我在 Chrome 和 Edge 中分别运行了 <strong>130 条步行路线</strong>的自动测试，两次均通过。沿一楼绕行 <strong>188.4 米</strong>，脚下高度始终一致。从连廊到花园的 <strong>20 处连接点</strong>，也都能下阶后原路走回。</p>
         <p class="muted">距离和连接点数量来自三维模型。台阶级数与尺寸按场景估算，未经现场测绘。</p>
       </div>
     </div>

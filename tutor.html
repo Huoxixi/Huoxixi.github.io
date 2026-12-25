@@ -6,7 +6,7 @@
   <title>家教拾单 · 戴翔宇</title>
   <meta name="description" content="家教群里常有重复转发。老师在电脑上按科目、地区和课酬筛选，相同单号合并显示，原文逐条保留。">
   <meta name="theme-color" content="#f8fbfa">
-  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="portfolio.css?v=work2">
   <script src="portfolio.js" defer></script>
   <script src="video.js" defer></script>
 </head>
@@ -45,11 +45,15 @@
   </section>
   <section class="case" aria-labelledby="work-title">
     <div class="lead">
-      <h2 id="work-title">筛选优化</h2>
+      <h2 id="work-title">我的主要工作</h2>
       <div>
+        <h3>把反复翻群变成一次提取、多次筛选</h3>
+        <p>我把群消息提取和条件筛选拆开。老师每次启动后选择群聊并授权，工具只提取近 48 小时内本机可读的文字消息。改年级、科目、地区或课酬时，可以直接在已有消息里重筛。</p>
+        <h3>从一条群消息整理出一份订单</h3>
+        <p>我用 AI 编程工具开发并打包了 Windows 测试版，用本地规则提取单号、上课地点、课酬和教员要求。相同单号的多次转发合并展示，每份原文都保留，老师可以核对条件后再收藏。</p>
+        <p>我把信息不全或要求冲突的订单单列为「待确认」，让老师自己判断。基础筛选在本机完成，无需调用大模型。</p>
         <h3>查清 290 条消息为什么全部被排除</h3>
-        <p>旧规则把“长宁支路”里的“长宁”当成行政区，按地区筛选时漏掉了订单。现在先识别完整路名，区县不明确时列入「待确认」。</p>
-        <p>科目和教员要求也有类似误判。例如“英语为主（一位）”，调整后把“一位”识别为人数，科目只保留英语。</p>
+        <p>我沿着原文、提取字段和筛选结果逐项排查，发现程序把“长宁支路”当成了长宁区。我改为先识别完整路名，区县不明确时留给老师确认。又把“英语为主（一位）”中的人数和科目分开，避免人数干扰科目匹配。</p>
       </div>
     </div>
     <div class="evidence orders-proof">

@@ -36,3 +36,11 @@
   .chapters button,.campus .views {font-size:14px}
   .chapters {gap:3px}
 }
+.campus-views {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gutter);margin-bottom:clamp(30px,4vw,64px)}
+.campus-views img {width:100%;height:auto;border-radius:var(--radius)}
+.campus-views figcaption {margin-top:9px;font-size:15px}
+#change {border-top:1px solid var(--line);padding-top:clamp(24px,3vw,44px);scroll-margin-top:16px}
+@media(max-width:739px){
+  .campus-views {grid-template-columns:1fr;gap:20px}
+  .campus-views figcaption {margin-top:6px}
+}

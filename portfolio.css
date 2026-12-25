@@ -454,3 +454,4 @@ body:not(.index) header {height:68px}
   .motion .hero .plot {right:8px;left:25px}
   .routes .comparison {aspect-ratio:1280/910}
 }
+.case .lead p + h3 {margin-top:clamp(23px,2.2vw,34px)}

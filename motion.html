@@ -6,7 +6,7 @@
   <title>轻量级 3D 动捕 · 戴翔宇</title>
   <meta name="description" content="逐帧摆出一段舞很费时。创作者可以直接用录像驱动角色，再单独调整手势和落脚。">
   <meta name="theme-color" content="#191723">
-  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="portfolio.css?v=work2">
   <script src="portfolio.js" defer></script>
   <script src="video.js" defer></script>
 </head>
@@ -60,11 +60,16 @@
   </section>
   <section class="case" aria-labelledby="work-title">
     <div class="lead">
-      <h2 id="work-title">我的工作</h2>
+      <h2 id="work-title">我的主要工作</h2>
       <div>
-        <h3>找出换脚时的全身抖动，制定验收标准</h3>
-        <p>我看成片时发现，换脚瞬间膝盖和上身一起抖动。复查发现，脚尖和脚跟短暂丢失，系统校正鞋底高度时带动了全身。</p>
-        <p>修订版分别衔接两只脚短暂丢失的轨迹。我要求对齐修前修后的 11.85–12.65 秒，既看膝线跳动，也看重心转移是否自然。逐帧测量由 AI 辅助。</p>
+        <h3>把动作提取和角色制作拆开</h3>
+        <p>为了让创作者能用同一支舞试几个角色，我把录像分析和角色选择拆成两步，先从视频中提取身体、手指和面部动作，按原片时间保存。换角色时直接复用动作，再按新角色的骨骼和服装重新生成画面。</p>
+        <h3>把真人动作转到角色身上</h3>
+        <p>我用 RTMW-L 定位画面中的关节，用 InstantHMR 估计三维姿态，再把动作映射到角色骨骼。手部放大后单独识别指节，面部提取眨眼和嘴部动作，落脚时分别检查左右鞋底与地面的接触。</p>
+        <p>我用 AI 编程工具把动作数据接入 Blender，写入关键帧，重新计算发丝和裙摆的运动。创作者可以直接导出带原声的短片，也可以打开工程微调某一帧。</p>
+        <h3>从膝盖的抖动追到脚尖和脚跟</h3>
+        <p>我在成片里发现，换脚时膝盖和上身一起抖。逐帧对照原片、脚部轨迹和角色鞋底后，我发现脚尖和脚跟短暂丢失，贴地校正随之拉动了全身。</p>
+        <p>我修改了贴地算法，分别衔接左右脚短暂缺失的轨迹，再对齐修订前后的 <strong>11.85–12.65 秒</strong>，用脚本测量膝线跳动，同时回看重心转移。这个片段的跳动峰值从 <strong>55 像素降到 7 像素</strong>。</p>
       </div>
     </div>
 
