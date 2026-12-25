@@ -9,3 +9,5 @@
 动捕图表来自同一换脚片段修订前后的本机测量，详见 [25 个采样点](assets/foot-switch-measurements.csv)。图中保留有读数的 23 个位置，首尾两点未计位移。客服案例采用本机固定题复测，家教案例为合成界面和脱敏统计。
 
 网页设计参考 FreeFrame Studio 与 Rillmark，保留[模板许可](TEMPLATE-LICENSE.txt)。
+
+[重建周南](zhounan.html) 的画面来自个人项目「雪落校园」教学楼复核版（2026-12-20）。建筑、陈设和雪景为三维模拟，未附校园实拍。漫游内含 [Three.js 0.160.1](https://www.npmjs.com/package/three/v/0.160.1)，MIT 许可全文随场景保留。脚步声采用 [ragamuffin](https://freesound.org/people/ragamuffin/sounds/118985/) 与 [SpliceSound](https://freesound.org/people/SpliceSound/sounds/170506/) 的石面行走录音，按 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 取样混音。
